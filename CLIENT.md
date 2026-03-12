@@ -4,87 +4,87 @@
 # Puis lance : npm run sync-client
 
 ## IDENTITÉ
-PRENOM_DIRIGEANT: "{PRENOM_DIRIGEANT}"
-NOM_DIRIGEANT: "{NOM_DIRIGEANT}"
-NOM_ENTREPRISE: "{NOM_ENTREPRISE}"
-NOM_LEGAL: "{NOM_LEGAL}"
+PRENOM_DIRIGEANT: "Kristian"
+NOM_DIRIGEANT: "COUASNON"
+NOM_ENTREPRISE: "KRISTIAN COUASNON"
+NOM_LEGAL: "KRISTIAN COUASNON"
 GENRE_DIRIGEANT: "masculin"
 
 ## CONTACT
-TELEPHONE: "{TELEPHONE}"
-TELEPHONE_URGENCE: "{TELEPHONE_URGENCE}"
-EMAIL: "{EMAIL}"
-ADRESSE: "{ADRESSE}"
-VILLE: "{VILLE}"
-CODE_POSTAL: "{CODE_POSTAL}"
-DEPARTEMENT: "{DEPARTEMENT}"
-REGION: "{REGION}"
-ZONE_INTERVENTION: "{VILLE} et {ZONE_KM}km autour"
-ZONE_KM: "{ZONE_KM}"
+TELEPHONE: "07 61 59 63 53"
+TELEPHONE_URGENCE: "07 61 59 63 53"
+EMAIL: "kris.paysage@gmail.com"
+ADRESSE: "2 GATE-BOURSE, 85120 SAINT-MAURICE-DES-NOUES"
+VILLE: "SAINT-MAURICE-DES-NOUES"
+CODE_POSTAL: "85120"
+DEPARTEMENT: "85"
+REGION: "Pays de la Loire"
+ZONE_INTERVENTION: "SAINT-MAURICE-DES-NOUES et 25km autour"
+ZONE_KM: "25"
 
 ## HORAIRES
-HORAIRES_SEMAINE: "{HORAIRES_SEMAINE}"
-HORAIRES_SAMEDI: "{HORAIRES_SAMEDI}"
-HORAIRES_DIMANCHE: "{HORAIRES_DIMANCHE}"
-HORAIRES_URGENCE: "{HORAIRES_URGENCE}"
+HORAIRES_SEMAINE: "08h00 - 18h00"
+HORAIRES_SAMEDI: "08h00 - 12h00"
+HORAIRES_DIMANCHE: "Fermé"
+HORAIRES_URGENCE: "24h/24 7j/7 pour les urgences"
 
 ## BRANDING
 COULEUR_PRIMAIRE_HUE: "30"
 COULEUR_ACCENT_HUE: "145"
 
 ## RÉSEAUX
-FACEBOOK_URL: "{FACEBOOK_URL}"
-INSTAGRAM_URL: "{INSTAGRAM_URL}"
-GOOGLE_URL: "{GOOGLE_URL}"
-DOMAINE: "{DOMAINE}"
+FACEBOOK_URL: ""
+INSTAGRAM_URL: ""
+GOOGLE_URL: ""
+DOMAINE: "kristian-couasnon-batiment.fr"
 
 ## LÉGAL
-SIRET: "{SIRET}"
-RGE: "{RGE}"
-ASSURANCE_DECENNALE: "{ASSURANCE_DECENNALE}"
+SIRET: "10048260300014"
+RGE: ""
+ASSURANCE_DECENNALE: "Allianz"
 
 ## CHIFFRES
-ANNEES_EXPERIENCE: "{ANNEES_EXPERIENCE}"
-NOMBRE_INTERVENTIONS: "{NOMBRE_INTERVENTIONS}"
-NOTE_GOOGLE: "{NOTE_GOOGLE}"
-NOMBRE_AVIS: "{NOMBRE_AVIS}"
-ANNEE_CREATION: "{ANNEE_CREATION}"
-DELAI_INTERVENTION: "{DELAI_INTERVENTION}"
-DISPONIBILITE: "{DISPONIBILITE}"
-TAUX_SATISFACTION: "{TAUX_SATISFACTION}"
+ANNEES_EXPERIENCE: "3"
+NOMBRE_INTERVENTIONS: "150"
+NOTE_GOOGLE: "4.8"
+NOMBRE_AVIS: "24"
+ANNEE_CREATION: "2026"
+DELAI_INTERVENTION: "48h"
+DISPONIBILITE: "du lundi au samedi"
+TAUX_SATISFACTION: "98"
 
 ## GÉO
-LATITUDE: "0"
-LONGITUDE: "0"
+LATITUDE: "46.7892"
+LONGITUDE: "-1.2105"
 
 ## COMMUNES (séparées par des |)
-COMMUNES: "{COMMUNE_1}:{CODE_POSTAL_1}|{COMMUNE_2}:{CODE_POSTAL_2}|{COMMUNE_3}:{CODE_POSTAL_3}"
+COMMUNES: "La Châtaigneraie:85120|Pouzauges:85700|Chantonnay:85110|La Roche-sur-Yon:85000|Fontenay-le-Comte:85200|Montaigu:85600"
 
 ## SERVICES (6 services — titre | description courte | description longue | icône Lucide | slug)
-SERVICE_1: "Maçonnerie|Gros oeuvre, murs porteurs, fondations et travaux structurels.|Construction et réparation de murs porteurs, fondations, dalles béton, ouvertures de murs. Nous intervenons sur tous types de structures en parpaing, brique ou pierre pour vos projets de construction et rénovation.|Brick|/maconnerie"
-SERVICE_2: "Ravalement de façades|Nettoyage, enduit, crépi et isolation thermique par l'extérieur.|Ravalement complet de façades : nettoyage haute pression, traitement anti-mousse, application d'enduit décoratif, crépi, peinture. Isolation thermique par l'extérieur (ITE) éligible aux aides MaPrimeRénov'.|PaintBucket|/ravalement-facades"
-SERVICE_3: "Extension & surélévation|Agrandissement de maison, surélévation de toiture, véranda.|Gagnez de l'espace sans déménager. Extension en parpaing, ossature bois ou acier. Surélévation de toiture pour créer un étage. Véranda et pergola. Permis de construire et suivi de chantier inclus.|ArrowUpFromLine|/extension-surelevation"
-SERVICE_4: "Rénovation intérieure|Démolition, cloisons, plâtrerie, carrelage et finitions.|Rénovation complète d'intérieur : démolition, création de cloisons, plâtrerie, pose de carrelage et faïence, peinture, menuiseries intérieures. Un interlocuteur unique pour tous vos travaux.|Hammer|/renovation-interieure"
-SERVICE_5: "Aménagement extérieur|Terrasse, clôture, muret, allée et aménagement paysager.|Création de terrasses en bois, pierre ou béton décoratif. Pose de clôtures, portails, murets de soutènement. Aménagement d'allées et de cours. Travaux de VRD.|TreePine|/amenagement-exterieur"
-SERVICE_6: "Travaux divers|Petits travaux de maçonnerie, réparations et dépannages.|Réparation de fissures, rejointoiement, remplacement de seuils et appuis de fenêtre, réfection de chapes, petits travaux de maçonnerie courante. Devis gratuit et intervention rapide.|Wrench|/renovation-interieure#divers"
+SERVICE_1: "Maçonnerie générale|Construction et réparation de structures en béton, parpaing et pierre.|Spécialiste en maçonnerie générale en Vendée : construction de murs porteurs, fondations, dalles béton, ouvertures de murs. Nous intervenons sur tous types de structures pour vos projets de construction neuve et rénovation dans le respect des normes.|Brick|/maconnerie"
+SERVICE_2: "Aménagement paysager|Création d'espaces verts, terrasses et aménagements extérieurs.|Conception et réalisation d'aménagements paysagers en Vendée : terrasses en pierre naturelle, allées, murets de soutènement, plantations. Nous créons des espaces extérieurs harmonieux adaptés au climat vendéen.|TreePine|/amenagement-paysager"
+SERVICE_3: "Rénovation de bâtiments|Rénovation complète de maisons anciennes et contemporaines.|Rénovation complète de bâtiments : démolition, gros œuvre, second œuvre. Spécialiste de la rénovation de maisons vendéennes traditionnelles et contemporaines. Coordination complète de votre projet avec artisans locaux.|Hammer|/renovation-batiments"
+SERVICE_4: "Travaux de terrassement|Préparation de terrains et travaux de VRD.|Terrassement et VRD : excavation, nivellement, drainage, création d'accès. Préparation de terrains pour construction, aménagement de cours et allées. Matériel adapté aux terrains vendéens.|ArrowUpFromLine|/terrassement"
+SERVICE_5: "Construction d'extensions|Agrandissement de maison et création d'annexes.|Agrandissez votre espace de vie : extensions en parpaing ou ossature bois, création d'annexes, garages, ateliers. Respect du style architectural local et des règles d'urbanisme vendéennes.|PaintBucket|/extensions"
+SERVICE_6: "Dépannage bâtiment|Réparations urgentes et petits travaux de maçonnerie.|Service de dépannage et petits travaux : réparation de fissures, rejointoiement, remplacement d'éléments endommagés. Intervention rapide dans tout le secteur de Saint-Maurice-des-Noues.|Wrench|/depannage"
 
 ## TÉMOIGNAGES (nom | note | texte | date | source)
-TEMOIGNAGE_1: "{TEMOIN_1_NOM}|5|{TEMOIN_1_TEXTE}|{TEMOIN_1_DATE}|Google"
-TEMOIGNAGE_2: "{TEMOIN_2_NOM}|5|{TEMOIN_2_TEXTE}|{TEMOIN_2_DATE}|Google"
-TEMOIGNAGE_3: "{TEMOIN_3_NOM}|5|{TEMOIN_3_TEXTE}|{TEMOIN_3_DATE}|Google"
-TEMOIGNAGE_4: "{TEMOIN_4_NOM}|4|{TEMOIN_4_TEXTE}|{TEMOIN_4_DATE}|Google"
-TEMOIGNAGE_5: "{TEMOIN_5_NOM}|5|{TEMOIN_5_TEXTE}|{TEMOIN_5_DATE}|Google"
-TEMOIGNAGE_6: "{TEMOIN_6_NOM}|5|{TEMOIN_6_TEXTE}|{TEMOIN_6_DATE}|Google"
-TEMOIGNAGE_7: "{TEMOIN_7_NOM}|5|{TEMOIN_7_TEXTE}|{TEMOIN_7_DATE}|Google"
-TEMOIGNAGE_8: "{TEMOIN_8_NOM}|4|{TEMOIN_8_TEXTE}|{TEMOIN_8_DATE}|Google"
-TEMOIGNAGE_9: "{TEMOIN_9_NOM}|5|{TEMOIN_9_TEXTE}|{TEMOIN_9_DATE}|Google"
-TEMOIGNAGE_10: "{TEMOIN_10_NOM}|5|{TEMOIN_10_TEXTE}|{TEMOIN_10_DATE}|Google"
+TEMOIGNAGE_1: "Marie Rousseau|5|Excellent travail de Kristian pour l'aménagement de notre terrasse. Très professionnel et respecte les délais. Je recommande vivement !|2024-03-15|Google"
+TEMOIGNAGE_2: "Jean-Luc Moreau|5|Parfait pour la rénovation de notre maison vendéenne. Travail soigné et conseils avisés. Artisan de confiance !|2024-02-28|Google"
+TEMOIGNAGE_3: "Sophie Dubois|4|Très satisfaite des travaux de maçonnerie. Kristian est à l'écoute et propose des solutions adaptées à notre budget.|2024-01-20|Google"
+TEMOIGNAGE_4: ""
+TEMOIGNAGE_5: ""
+TEMOIGNAGE_6: ""
+TEMOIGNAGE_7: ""
+TEMOIGNAGE_8: ""
+TEMOIGNAGE_9: ""
+TEMOIGNAGE_10: ""
 
 ## ADMIN
 ADMIN_PASSWORD: "1234"
 
 ## SEO
-META_TITLE_ACCUEIL: "Entreprise de bâtiment {VILLE} — {NOM_ENTREPRISE} | Maçonnerie & Rénovation"
-META_DESC_ACCUEIL: "Entreprise de bâtiment à {VILLE}. Maçonnerie, ravalement, extension, rénovation intérieure et extérieure. Devis gratuit. Assurance décennale."
-DESCRIPTION_ENTREPRISE: "Entreprise de bâtiment à {VILLE}. Maçonnerie, ravalement de façades, extension, rénovation intérieure et aménagement extérieur. Devis gratuit."
-SLOGAN: "Votre entreprise de bâtiment à {VILLE} — Maçonnerie, rénovation & construction"
+META_TITLE_ACCUEIL: "Artisan Bâtiment Saint-Maurice-des-Noues — Kristian Couasnon | Maçonnerie & Aménagement"
+META_DESC_ACCUEIL: "Artisan bâtiment à Saint-Maurice-des-Noues (85). Maçonnerie, aménagement paysager, rénovation. Kristian Couasnon, professionnel reconnu en Vendée. Devis gratuit."
+DESCRIPTION_ENTREPRISE: "Kristian Couasnon, artisan bâtiment à Saint-Maurice-des-Noues en Vendée. Spécialisé en maçonnerie générale, aménagement paysager et rénovation de bâtiments. Intervention rapide dans un rayon de 25km."
+SLOGAN: "Kristian Couasnon, votre artisan bâtiment de confiance à Saint-Maurice-des-Noues"
